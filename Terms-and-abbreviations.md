@@ -635,6 +635,13 @@ href="file:///C:/Users/Alex/AppData/Local/Temp/msohtmlclip1/01/clip_colorschemem
 <!--
  /* Font Definitions */
  @font-face
+	{font-family:"Cambria Math";
+	panose-1:2 4 5 3 5 4 6 3 2 4;
+	mso-font-charset:1;
+	mso-generic-font-family:roman;
+	mso-font-pitch:variable;
+	mso-font-signature:0 0 0 0 0 0;}
+@font-face
 	{font-family:Calibri;
 	panose-1:2 15 5 2 2 2 4 3 2 4;
 	mso-font-charset:204;
@@ -747,8 +754,9 @@ table.MsoTableGrid
 <!--StartFragment-->
 
 
-Сервис | Сервис рекомендаций банковских продуктов.
+Термин | Описание
 -- | --
+Сервис | Сервис рекомендаций банковских продуктов.
 Продукт | Банковский продукт
 Клиент | Клиент банка.
 Рекомендации | Предложение клиентам банка продуктов банка с их описанием на человекопонятном   языке.
